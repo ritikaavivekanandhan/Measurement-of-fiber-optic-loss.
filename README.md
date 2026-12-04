@@ -1,4 +1,3 @@
-# EXP.NO:1 Measurement-of-fiber-optic-loss
 # Experimental Verification of Various Fiber Losses — Propagation Loss and Bending Loss
 
 # Propagation and Bending Losses in Plastic Fiber
